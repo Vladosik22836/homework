@@ -1,0 +1,95 @@
+    h2  {
+        margin-left: 700px;
+        margin-top: 50px;
+    }
+
+    body {
+        margin: 0;
+        background: #f2f2f2;
+        font-family: Arial;
+    }
+
+    /* --------- ГОДИННИК --------- */
+
+    .clock-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 40px;
+    }
+
+    .clock {
+        width: 300px;
+        height: 300px;
+        border: 6px solid teal;
+        border-radius: 50%;
+        position: relative;
+    }
+
+    .hand {
+        position: absolute;
+        width: 4px;
+        background: teal;
+        top: 50%;
+        left: 50%;
+        transform-origin: bottom;
+        transform: translateX(-50%) translateY(-100%);
+    }
+
+    #hour {
+        height: 70px;
+    }
+
+    #minute {
+        height: 100px;
+    }
+
+    /* --------- СТУЛКИ --------- */
+
+    .wrapper {
+        margin-top: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        width: 500px;
+        height: 200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .text {
+        position: absolute;
+        font-size: 32px;
+        font-weight: bold;
+        opacity: 0;
+        transition: opacity 0.2s;
+    }
+
+    .door {
+        width: 50%;
+        height: 100%;
+        background: rgb(120, 20, 80);
+        border: 3px solid rgb(90, 10, 60);
+        transition: transform 2s;
+    }
+
+    .left {
+        transform-origin: left center;
+    }
+
+    .right {
+        transform-origin: right center;
+    }
+
+    .wrapper:hover .left {
+        transform: perspective(600px) rotateY(60deg);
+    }
+
+    .wrapper:hover .right {
+        transform: perspective(600px) rotateY(-60deg);
+    }
+
+    .wrapper:hover .text {
+        opacity: 1;
+    }
